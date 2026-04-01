@@ -19,12 +19,48 @@ def extract_patch(game_version):
     return str(game_version)
 
 
+def normalize_tier(elo_value):
+    """Convert elo values like 'GOLD_IV' or 'GOLD' to just 'gold'."""
+    s = str(elo_value).upper()
+    # Strip division suffix (e.g. _IV, _I, _II, _III)
+    for suffix in ['_IV', '_III', '_II', '_I']:
+        if s.endswith(suffix):
+            s = s[:-len(suffix)]
+            break
+    return s.lower()
+
+
+# Column name mappings for different dataset formats
+COLUMN_ALIASES = {
+    'championId': ['championId', 'champion_id'],
+    'championName': ['championName', 'champion_name'],
+    'totalHealsOnTeammates': ['totalHealsOnTeammates', 'total_heals_on_teammates'],
+    'gameVersion': ['gameVersion', 'game_version'],
+    'tier': ['tier', 'elo', 'rank'],
+}
+
+
+def resolve_columns(df):
+    """Map dataset columns to our expected names, handling different naming conventions."""
+    rename_map = {}
+    for target, aliases in COLUMN_ALIASES.items():
+        for alias in aliases:
+            if alias in df.columns and alias != target:
+                rename_map[alias] = target
+                break
+    if rename_map:
+        df = df.rename(columns=rename_map)
+    return df
+
+
 def process_kaggle_csv(csv_path):
     """
     Process a Kaggle match CSV and return nested dict:
     { patch: { rank: [ {name, championId, avgAllyHealing, gamesAnalyzed, source} ] } }
     """
-    df = pd.read_csv(csv_path, dtype={'gameVersion': str})
+    df = pd.read_csv(csv_path, dtype={'gameVersion': str, 'elo': str, 'tier': str})
+
+    df = resolve_columns(df)
 
     required = ['championId', 'championName', 'totalHealsOnTeammates', 'gameVersion', 'tier']
     for col in required:
@@ -33,7 +69,7 @@ def process_kaggle_csv(csv_path):
 
     df = df[required].copy()
     df['patch'] = df['gameVersion'].apply(extract_patch)
-    df['tier'] = df['tier'].str.lower()
+    df['tier'] = df['tier'].apply(normalize_tier)
 
     result = {}
 

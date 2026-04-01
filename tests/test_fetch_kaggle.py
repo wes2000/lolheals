@@ -68,3 +68,18 @@ class TestProcessKaggleCsv:
         csv_path = make_csv(tmp_path, rows)
         result = process_kaggle_csv(str(csv_path))
         assert "14.10" in result
+
+    def test_handles_elo_column_instead_of_tier(self, tmp_path):
+        """HuggingFace datasets use 'elo' with values like 'GOLD_IV'."""
+        rows = [
+            {"championId": 16, "championName": "Soraka", "totalHealsOnTeammates": 10000, "totalHeal": 15000, "gameVersion": "14.7.571.9528", "elo": "GOLD_IV"},
+            {"championId": 16, "championName": "Soraka", "totalHealsOnTeammates": 12000, "totalHeal": 18000, "gameVersion": "14.7.571.9528", "elo": "GOLD_I"},
+        ]
+        csv_path = make_csv(tmp_path, rows)
+        result = process_kaggle_csv(str(csv_path))
+        assert "14.7" in result
+        # Both GOLD_IV and GOLD_I should map to "gold"
+        gold_data = result["14.7"]["gold"]
+        soraka = next(c for c in gold_data if c["name"] == "Soraka")
+        assert soraka["avgAllyHealing"] == 11000
+        assert soraka["gamesAnalyzed"] == 2
