@@ -1,7 +1,7 @@
 // js/app.js — data loading, filter logic, table rendering
 
 // Configuration — change DATA_DIR to 'data/merged' once pipeline is ready
-const DATA_DIR = 'data/sample';
+const DATA_DIR = 'data/merged';
 
 let DDRAGON_VERSION = '14.10.1'; // updated dynamically on load
 const LOW_SAMPLE_THRESHOLD = 50;

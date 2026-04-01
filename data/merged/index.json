@@ -1,0 +1,6 @@
+{
+  "patches": ["15.1", "14.24", "14.23"],
+  "ranks": ["all", "iron", "bronze", "silver", "gold", "platinum", "emerald", "diamond", "master", "grandmaster", "challenger"],
+  "defaultPatch": "15.1",
+  "defaultRank": "all"
+}
