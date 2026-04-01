@@ -1,0 +1,1162 @@
+{
+  "patch": "14.4",
+  "rank": "challenger",
+  "lastUpdated": "2026-04-01T18:48:03.777983+00:00",
+  "champions": [
+    {
+      "name": "Soraka",
+      "championId": 16,
+      "avgAllyHealing": 19111,
+      "gamesAnalyzed": 16,
+      "source": "kaggle"
+    },
+    {
+      "name": "Sona",
+      "championId": 37,
+      "avgAllyHealing": 8571,
+      "gamesAnalyzed": 10,
+      "source": "kaggle"
+    },
+    {
+      "name": "Nami",
+      "championId": 267,
+      "avgAllyHealing": 8204,
+      "gamesAnalyzed": 12,
+      "source": "kaggle"
+    },
+    {
+      "name": "Milio",
+      "championId": 902,
+      "avgAllyHealing": 5981,
+      "gamesAnalyzed": 12,
+      "source": "kaggle"
+    },
+    {
+      "name": "Taric",
+      "championId": 44,
+      "avgAllyHealing": 5686,
+      "gamesAnalyzed": 10,
+      "source": "kaggle"
+    },
+    {
+      "name": "Nidalee",
+      "championId": 76,
+      "avgAllyHealing": 4859,
+      "gamesAnalyzed": 55,
+      "source": "kaggle"
+    },
+    {
+      "name": "Yuumi",
+      "championId": 350,
+      "avgAllyHealing": 4042,
+      "gamesAnalyzed": 4,
+      "source": "kaggle"
+    },
+    {
+      "name": "Janna",
+      "championId": 40,
+      "avgAllyHealing": 3888,
+      "gamesAnalyzed": 61,
+      "source": "kaggle"
+    },
+    {
+      "name": "Alistar",
+      "championId": 12,
+      "avgAllyHealing": 3652,
+      "gamesAnalyzed": 32,
+      "source": "kaggle"
+    },
+    {
+      "name": "Senna",
+      "championId": 235,
+      "avgAllyHealing": 3484,
+      "gamesAnalyzed": 142,
+      "source": "kaggle"
+    },
+    {
+      "name": "Zilean",
+      "championId": 26,
+      "avgAllyHealing": 3263,
+      "gamesAnalyzed": 18,
+      "source": "kaggle"
+    },
+    {
+      "name": "Seraphine",
+      "championId": 147,
+      "avgAllyHealing": 3026,
+      "gamesAnalyzed": 21,
+      "source": "kaggle"
+    },
+    {
+      "name": "Rakan",
+      "championId": 497,
+      "avgAllyHealing": 2620,
+      "gamesAnalyzed": 45,
+      "source": "kaggle"
+    },
+    {
+      "name": "Kindred",
+      "championId": 203,
+      "avgAllyHealing": 2291,
+      "gamesAnalyzed": 37,
+      "source": "kaggle"
+    },
+    {
+      "name": "Lulu",
+      "championId": 117,
+      "avgAllyHealing": 2241,
+      "gamesAnalyzed": 25,
+      "source": "kaggle"
+    },
+    {
+      "name": "Ivern",
+      "championId": 427,
+      "avgAllyHealing": 2097,
+      "gamesAnalyzed": 30,
+      "source": "kaggle"
+    },
+    {
+      "name": "Bard",
+      "championId": 432,
+      "avgAllyHealing": 1769,
+      "gamesAnalyzed": 26,
+      "source": "kaggle"
+    },
+    {
+      "name": "Nilah",
+      "championId": 895,
+      "avgAllyHealing": 1261,
+      "gamesAnalyzed": 8,
+      "source": "kaggle"
+    },
+    {
+      "name": "Fiora",
+      "championId": 114,
+      "avgAllyHealing": 1117,
+      "gamesAnalyzed": 30,
+      "source": "kaggle"
+    },
+    {
+      "name": "Naafiri",
+      "championId": 950,
+      "avgAllyHealing": 1057,
+      "gamesAnalyzed": 4,
+      "source": "kaggle"
+    },
+    {
+      "name": "Braum",
+      "championId": 201,
+      "avgAllyHealing": 992,
+      "gamesAnalyzed": 37,
+      "source": "kaggle"
+    },
+    {
+      "name": "Renata",
+      "championId": 888,
+      "avgAllyHealing": 883,
+      "gamesAnalyzed": 19,
+      "source": "kaggle"
+    },
+    {
+      "name": "Kayle",
+      "championId": 10,
+      "avgAllyHealing": 765,
+      "gamesAnalyzed": 13,
+      "source": "kaggle"
+    },
+    {
+      "name": "Maokai",
+      "championId": 57,
+      "avgAllyHealing": 711,
+      "gamesAnalyzed": 114,
+      "source": "kaggle"
+    },
+    {
+      "name": "Lux",
+      "championId": 99,
+      "avgAllyHealing": 689,
+      "gamesAnalyzed": 6,
+      "source": "kaggle"
+    },
+    {
+      "name": "Rammus",
+      "championId": 33,
+      "avgAllyHealing": 585,
+      "gamesAnalyzed": 3,
+      "source": "kaggle"
+    },
+    {
+      "name": "Kennen",
+      "championId": 85,
+      "avgAllyHealing": 566,
+      "gamesAnalyzed": 7,
+      "source": "kaggle"
+    },
+    {
+      "name": "Zac",
+      "championId": 154,
+      "avgAllyHealing": 515,
+      "gamesAnalyzed": 38,
+      "source": "kaggle"
+    },
+    {
+      "name": "Leona",
+      "championId": 89,
+      "avgAllyHealing": 473,
+      "gamesAnalyzed": 18,
+      "source": "kaggle"
+    },
+    {
+      "name": "Thresh",
+      "championId": 412,
+      "avgAllyHealing": 468,
+      "gamesAnalyzed": 22,
+      "source": "kaggle"
+    },
+    {
+      "name": "Velkoz",
+      "championId": 161,
+      "avgAllyHealing": 463,
+      "gamesAnalyzed": 12,
+      "source": "kaggle"
+    },
+    {
+      "name": "Sejuani",
+      "championId": 113,
+      "avgAllyHealing": 390,
+      "gamesAnalyzed": 6,
+      "source": "kaggle"
+    },
+    {
+      "name": "TahmKench",
+      "championId": 223,
+      "avgAllyHealing": 316,
+      "gamesAnalyzed": 10,
+      "source": "kaggle"
+    },
+    {
+      "name": "Diana",
+      "championId": 131,
+      "avgAllyHealing": 295,
+      "gamesAnalyzed": 9,
+      "source": "kaggle"
+    },
+    {
+      "name": "Nautilus",
+      "championId": 111,
+      "avgAllyHealing": 283,
+      "gamesAnalyzed": 116,
+      "source": "kaggle"
+    },
+    {
+      "name": "Draven",
+      "championId": 119,
+      "avgAllyHealing": 270,
+      "gamesAnalyzed": 34,
+      "source": "kaggle"
+    },
+    {
+      "name": "Varus",
+      "championId": 110,
+      "avgAllyHealing": 253,
+      "gamesAnalyzed": 72,
+      "source": "kaggle"
+    },
+    {
+      "name": "Rumble",
+      "championId": 68,
+      "avgAllyHealing": 247,
+      "gamesAnalyzed": 36,
+      "source": "kaggle"
+    },
+    {
+      "name": "Fizz",
+      "championId": 105,
+      "avgAllyHealing": 241,
+      "gamesAnalyzed": 8,
+      "source": "kaggle"
+    },
+    {
+      "name": "Jhin",
+      "championId": 202,
+      "avgAllyHealing": 240,
+      "gamesAnalyzed": 18,
+      "source": "kaggle"
+    },
+    {
+      "name": "Sett",
+      "championId": 875,
+      "avgAllyHealing": 226,
+      "gamesAnalyzed": 8,
+      "source": "kaggle"
+    },
+    {
+      "name": "Hwei",
+      "championId": 910,
+      "avgAllyHealing": 220,
+      "gamesAnalyzed": 76,
+      "source": "kaggle"
+    },
+    {
+      "name": "Brand",
+      "championId": 63,
+      "avgAllyHealing": 217,
+      "gamesAnalyzed": 22,
+      "source": "kaggle"
+    },
+    {
+      "name": "Ashe",
+      "championId": 22,
+      "avgAllyHealing": 207,
+      "gamesAnalyzed": 64,
+      "source": "kaggle"
+    },
+    {
+      "name": "Rell",
+      "championId": 526,
+      "avgAllyHealing": 194,
+      "gamesAnalyzed": 75,
+      "source": "kaggle"
+    },
+    {
+      "name": "Kalista",
+      "championId": 429,
+      "avgAllyHealing": 189,
+      "gamesAnalyzed": 50,
+      "source": "kaggle"
+    },
+    {
+      "name": "Taliyah",
+      "championId": 163,
+      "avgAllyHealing": 177,
+      "gamesAnalyzed": 91,
+      "source": "kaggle"
+    },
+    {
+      "name": "Shyvana",
+      "championId": 102,
+      "avgAllyHealing": 175,
+      "gamesAnalyzed": 5,
+      "source": "kaggle"
+    },
+    {
+      "name": "Vladimir",
+      "championId": 8,
+      "avgAllyHealing": 172,
+      "gamesAnalyzed": 14,
+      "source": "kaggle"
+    },
+    {
+      "name": "Zoe",
+      "championId": 142,
+      "avgAllyHealing": 167,
+      "gamesAnalyzed": 8,
+      "source": "kaggle"
+    },
+    {
+      "name": "Zyra",
+      "championId": 143,
+      "avgAllyHealing": 166,
+      "gamesAnalyzed": 9,
+      "source": "kaggle"
+    },
+    {
+      "name": "Ezreal",
+      "championId": 81,
+      "avgAllyHealing": 162,
+      "gamesAnalyzed": 80,
+      "source": "kaggle"
+    },
+    {
+      "name": "Ahri",
+      "championId": 103,
+      "avgAllyHealing": 162,
+      "gamesAnalyzed": 44,
+      "source": "kaggle"
+    },
+    {
+      "name": "Smolder",
+      "championId": 901,
+      "avgAllyHealing": 162,
+      "gamesAnalyzed": 165,
+      "source": "kaggle"
+    },
+    {
+      "name": "Veigar",
+      "championId": 45,
+      "avgAllyHealing": 161,
+      "gamesAnalyzed": 9,
+      "source": "kaggle"
+    },
+    {
+      "name": "Karma",
+      "championId": 43,
+      "avgAllyHealing": 126,
+      "gamesAnalyzed": 107,
+      "source": "kaggle"
+    },
+    {
+      "name": "Kaisa",
+      "championId": 145,
+      "avgAllyHealing": 123,
+      "gamesAnalyzed": 86,
+      "source": "kaggle"
+    },
+    {
+      "name": "Orianna",
+      "championId": 61,
+      "avgAllyHealing": 122,
+      "gamesAnalyzed": 62,
+      "source": "kaggle"
+    },
+    {
+      "name": "Teemo",
+      "championId": 17,
+      "avgAllyHealing": 119,
+      "gamesAnalyzed": 10,
+      "source": "kaggle"
+    },
+    {
+      "name": "AurelionSol",
+      "championId": 136,
+      "avgAllyHealing": 119,
+      "gamesAnalyzed": 33,
+      "source": "kaggle"
+    },
+    {
+      "name": "Azir",
+      "championId": 268,
+      "avgAllyHealing": 100,
+      "gamesAnalyzed": 68,
+      "source": "kaggle"
+    },
+    {
+      "name": "Annie",
+      "championId": 1,
+      "avgAllyHealing": 97,
+      "gamesAnalyzed": 13,
+      "source": "kaggle"
+    },
+    {
+      "name": "Heimerdinger",
+      "championId": 74,
+      "avgAllyHealing": 96,
+      "gamesAnalyzed": 3,
+      "source": "kaggle"
+    },
+    {
+      "name": "Akali",
+      "championId": 84,
+      "avgAllyHealing": 85,
+      "gamesAnalyzed": 43,
+      "source": "kaggle"
+    },
+    {
+      "name": "Gwen",
+      "championId": 887,
+      "avgAllyHealing": 80,
+      "gamesAnalyzed": 19,
+      "source": "kaggle"
+    },
+    {
+      "name": "Neeko",
+      "championId": 518,
+      "avgAllyHealing": 71,
+      "gamesAnalyzed": 21,
+      "source": "kaggle"
+    },
+    {
+      "name": "Caitlyn",
+      "championId": 51,
+      "avgAllyHealing": 69,
+      "gamesAnalyzed": 4,
+      "source": "kaggle"
+    },
+    {
+      "name": "Syndra",
+      "championId": 134,
+      "avgAllyHealing": 68,
+      "gamesAnalyzed": 10,
+      "source": "kaggle"
+    },
+    {
+      "name": "Xerath",
+      "championId": 101,
+      "avgAllyHealing": 66,
+      "gamesAnalyzed": 12,
+      "source": "kaggle"
+    },
+    {
+      "name": "Gragas",
+      "championId": 79,
+      "avgAllyHealing": 60,
+      "gamesAnalyzed": 88,
+      "source": "kaggle"
+    },
+    {
+      "name": "Cassiopeia",
+      "championId": 69,
+      "avgAllyHealing": 52,
+      "gamesAnalyzed": 23,
+      "source": "kaggle"
+    },
+    {
+      "name": "Zeri",
+      "championId": 221,
+      "avgAllyHealing": 46,
+      "gamesAnalyzed": 76,
+      "source": "kaggle"
+    },
+    {
+      "name": "Viktor",
+      "championId": 112,
+      "avgAllyHealing": 44,
+      "gamesAnalyzed": 11,
+      "source": "kaggle"
+    },
+    {
+      "name": "Aphelios",
+      "championId": 523,
+      "avgAllyHealing": 43,
+      "gamesAnalyzed": 15,
+      "source": "kaggle"
+    },
+    {
+      "name": "Singed",
+      "championId": 27,
+      "avgAllyHealing": 42,
+      "gamesAnalyzed": 16,
+      "source": "kaggle"
+    },
+    {
+      "name": "Blitzcrank",
+      "championId": 53,
+      "avgAllyHealing": 41,
+      "gamesAnalyzed": 26,
+      "source": "kaggle"
+    },
+    {
+      "name": "Ornn",
+      "championId": 516,
+      "avgAllyHealing": 40,
+      "gamesAnalyzed": 8,
+      "source": "kaggle"
+    },
+    {
+      "name": "Viego",
+      "championId": 234,
+      "avgAllyHealing": 35,
+      "gamesAnalyzed": 82,
+      "source": "kaggle"
+    },
+    {
+      "name": "Galio",
+      "championId": 3,
+      "avgAllyHealing": 30,
+      "gamesAnalyzed": 11,
+      "source": "kaggle"
+    },
+    {
+      "name": "Sylas",
+      "championId": 517,
+      "avgAllyHealing": 28,
+      "gamesAnalyzed": 24,
+      "source": "kaggle"
+    },
+    {
+      "name": "Tristana",
+      "championId": 18,
+      "avgAllyHealing": 26,
+      "gamesAnalyzed": 53,
+      "source": "kaggle"
+    },
+    {
+      "name": "Kassadin",
+      "championId": 38,
+      "avgAllyHealing": 18,
+      "gamesAnalyzed": 24,
+      "source": "kaggle"
+    },
+    {
+      "name": "Poppy",
+      "championId": 78,
+      "avgAllyHealing": 14,
+      "gamesAnalyzed": 23,
+      "source": "kaggle"
+    },
+    {
+      "name": "Jax",
+      "championId": 24,
+      "avgAllyHealing": 7,
+      "gamesAnalyzed": 39,
+      "source": "kaggle"
+    },
+    {
+      "name": "TwistedFate",
+      "championId": 4,
+      "avgAllyHealing": 3,
+      "gamesAnalyzed": 83,
+      "source": "kaggle"
+    },
+    {
+      "name": "Olaf",
+      "championId": 2,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 27,
+      "source": "kaggle"
+    },
+    {
+      "name": "XinZhao",
+      "championId": 5,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 41,
+      "source": "kaggle"
+    },
+    {
+      "name": "Urgot",
+      "championId": 6,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 15,
+      "source": "kaggle"
+    },
+    {
+      "name": "Leblanc",
+      "championId": 7,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 20,
+      "source": "kaggle"
+    },
+    {
+      "name": "FiddleSticks",
+      "championId": 9,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 1,
+      "source": "kaggle"
+    },
+    {
+      "name": "MasterYi",
+      "championId": 11,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 6,
+      "source": "kaggle"
+    },
+    {
+      "name": "Ryze",
+      "championId": 13,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 4,
+      "source": "kaggle"
+    },
+    {
+      "name": "Sion",
+      "championId": 14,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 3,
+      "source": "kaggle"
+    },
+    {
+      "name": "Sivir",
+      "championId": 15,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 2,
+      "source": "kaggle"
+    },
+    {
+      "name": "Warwick",
+      "championId": 19,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 4,
+      "source": "kaggle"
+    },
+    {
+      "name": "Nunu",
+      "championId": 20,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 13,
+      "source": "kaggle"
+    },
+    {
+      "name": "MissFortune",
+      "championId": 21,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 2,
+      "source": "kaggle"
+    },
+    {
+      "name": "Tryndamere",
+      "championId": 23,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 8,
+      "source": "kaggle"
+    },
+    {
+      "name": "Morgana",
+      "championId": 25,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 3,
+      "source": "kaggle"
+    },
+    {
+      "name": "Evelynn",
+      "championId": 28,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 21,
+      "source": "kaggle"
+    },
+    {
+      "name": "Twitch",
+      "championId": 29,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 28,
+      "source": "kaggle"
+    },
+    {
+      "name": "Karthus",
+      "championId": 30,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 24,
+      "source": "kaggle"
+    },
+    {
+      "name": "Chogath",
+      "championId": 31,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 3,
+      "source": "kaggle"
+    },
+    {
+      "name": "Anivia",
+      "championId": 34,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 6,
+      "source": "kaggle"
+    },
+    {
+      "name": "Shaco",
+      "championId": 35,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 22,
+      "source": "kaggle"
+    },
+    {
+      "name": "DrMundo",
+      "championId": 36,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 9,
+      "source": "kaggle"
+    },
+    {
+      "name": "Irelia",
+      "championId": 39,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 44,
+      "source": "kaggle"
+    },
+    {
+      "name": "Gangplank",
+      "championId": 41,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 3,
+      "source": "kaggle"
+    },
+    {
+      "name": "Corki",
+      "championId": 42,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 12,
+      "source": "kaggle"
+    },
+    {
+      "name": "Trundle",
+      "championId": 48,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 6,
+      "source": "kaggle"
+    },
+    {
+      "name": "Swain",
+      "championId": 50,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 17,
+      "source": "kaggle"
+    },
+    {
+      "name": "Malphite",
+      "championId": 54,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 19,
+      "source": "kaggle"
+    },
+    {
+      "name": "Katarina",
+      "championId": 55,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 24,
+      "source": "kaggle"
+    },
+    {
+      "name": "Nocturne",
+      "championId": 56,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 7,
+      "source": "kaggle"
+    },
+    {
+      "name": "Renekton",
+      "championId": 58,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 48,
+      "source": "kaggle"
+    },
+    {
+      "name": "JarvanIV",
+      "championId": 59,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 8,
+      "source": "kaggle"
+    },
+    {
+      "name": "Elise",
+      "championId": 60,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 16,
+      "source": "kaggle"
+    },
+    {
+      "name": "MonkeyKing",
+      "championId": 62,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 9,
+      "source": "kaggle"
+    },
+    {
+      "name": "LeeSin",
+      "championId": 64,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 93,
+      "source": "kaggle"
+    },
+    {
+      "name": "Vayne",
+      "championId": 67,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 46,
+      "source": "kaggle"
+    },
+    {
+      "name": "Skarner",
+      "championId": 72,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 3,
+      "source": "kaggle"
+    },
+    {
+      "name": "Nasus",
+      "championId": 75,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 4,
+      "source": "kaggle"
+    },
+    {
+      "name": "Udyr",
+      "championId": 77,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 30,
+      "source": "kaggle"
+    },
+    {
+      "name": "Pantheon",
+      "championId": 80,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 18,
+      "source": "kaggle"
+    },
+    {
+      "name": "Mordekaiser",
+      "championId": 82,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 2,
+      "source": "kaggle"
+    },
+    {
+      "name": "Yorick",
+      "championId": 83,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 3,
+      "source": "kaggle"
+    },
+    {
+      "name": "Garen",
+      "championId": 86,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 22,
+      "source": "kaggle"
+    },
+    {
+      "name": "Malzahar",
+      "championId": 90,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 1,
+      "source": "kaggle"
+    },
+    {
+      "name": "Talon",
+      "championId": 91,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 15,
+      "source": "kaggle"
+    },
+    {
+      "name": "Riven",
+      "championId": 92,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 15,
+      "source": "kaggle"
+    },
+    {
+      "name": "KogMaw",
+      "championId": 96,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 2,
+      "source": "kaggle"
+    },
+    {
+      "name": "Shen",
+      "championId": 98,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 8,
+      "source": "kaggle"
+    },
+    {
+      "name": "Graves",
+      "championId": 104,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 28,
+      "source": "kaggle"
+    },
+    {
+      "name": "Volibear",
+      "championId": 106,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 71,
+      "source": "kaggle"
+    },
+    {
+      "name": "Rengar",
+      "championId": 107,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 37,
+      "source": "kaggle"
+    },
+    {
+      "name": "Ziggs",
+      "championId": 115,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 1,
+      "source": "kaggle"
+    },
+    {
+      "name": "Hecarim",
+      "championId": 120,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 8,
+      "source": "kaggle"
+    },
+    {
+      "name": "Khazix",
+      "championId": 121,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 25,
+      "source": "kaggle"
+    },
+    {
+      "name": "Darius",
+      "championId": 122,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 21,
+      "source": "kaggle"
+    },
+    {
+      "name": "Jayce",
+      "championId": 126,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 50,
+      "source": "kaggle"
+    },
+    {
+      "name": "Quinn",
+      "championId": 133,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 4,
+      "source": "kaggle"
+    },
+    {
+      "name": "Kayn",
+      "championId": 141,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 66,
+      "source": "kaggle"
+    },
+    {
+      "name": "Gnar",
+      "championId": 150,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 23,
+      "source": "kaggle"
+    },
+    {
+      "name": "Yasuo",
+      "championId": 157,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 47,
+      "source": "kaggle"
+    },
+    {
+      "name": "Camille",
+      "championId": 164,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 27,
+      "source": "kaggle"
+    },
+    {
+      "name": "Akshan",
+      "championId": 166,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 18,
+      "source": "kaggle"
+    },
+    {
+      "name": "Belveth",
+      "championId": 200,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 14,
+      "source": "kaggle"
+    },
+    {
+      "name": "Jinx",
+      "championId": 222,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 27,
+      "source": "kaggle"
+    },
+    {
+      "name": "Briar",
+      "championId": 233,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 5,
+      "source": "kaggle"
+    },
+    {
+      "name": "Lucian",
+      "championId": 236,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 17,
+      "source": "kaggle"
+    },
+    {
+      "name": "Zed",
+      "championId": 238,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 15,
+      "source": "kaggle"
+    },
+    {
+      "name": "Kled",
+      "championId": 240,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 3,
+      "source": "kaggle"
+    },
+    {
+      "name": "Ekko",
+      "championId": 245,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 24,
+      "source": "kaggle"
+    },
+    {
+      "name": "Qiyana",
+      "championId": 246,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 29,
+      "source": "kaggle"
+    },
+    {
+      "name": "Vi",
+      "championId": 254,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 38,
+      "source": "kaggle"
+    },
+    {
+      "name": "Aatrox",
+      "championId": 266,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 66,
+      "source": "kaggle"
+    },
+    {
+      "name": "Samira",
+      "championId": 360,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 32,
+      "source": "kaggle"
+    },
+    {
+      "name": "Illaoi",
+      "championId": 420,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 11,
+      "source": "kaggle"
+    },
+    {
+      "name": "RekSai",
+      "championId": 421,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 2,
+      "source": "kaggle"
+    },
+    {
+      "name": "Xayah",
+      "championId": 498,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 12,
+      "source": "kaggle"
+    },
+    {
+      "name": "Pyke",
+      "championId": 555,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 50,
+      "source": "kaggle"
+    },
+    {
+      "name": "Vex",
+      "championId": 711,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 2,
+      "source": "kaggle"
+    },
+    {
+      "name": "Yone",
+      "championId": 777,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 51,
+      "source": "kaggle"
+    },
+    {
+      "name": "Lillia",
+      "championId": 876,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 11,
+      "source": "kaggle"
+    },
+    {
+      "name": "KSante",
+      "championId": 897,
+      "avgAllyHealing": 0,
+      "gamesAnalyzed": 39,
+      "source": "kaggle"
+    }
+  ]
+}

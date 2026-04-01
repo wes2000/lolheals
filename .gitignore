@@ -2,7 +2,10 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-data/kaggle/*.csv
+data/kaggle/
+data/lolalytics/
+data/sample/
 node_modules/
 .DS_Store
 Thumbs.db
+all_js.txt
