@@ -4,6 +4,18 @@
 const DATA_DIR = 'data/merged';
 
 let DDRAGON_VERSION = '14.10.1'; // updated dynamically on load
+
+async function fetchLatestDDragonVersion() {
+  try {
+    const resp = await fetch('https://ddragon.leagueoflegends.com/api/versions.json');
+    const versions = await resp.json();
+    if (versions && versions.length > 0) {
+      DDRAGON_VERSION = versions[0];
+    }
+  } catch (e) {
+    console.warn('Could not fetch DDragon version, using fallback:', e);
+  }
+}
 const LOW_SAMPLE_THRESHOLD = 50;
 
 // Data Dragon uses non-obvious names for some champions
@@ -218,6 +230,7 @@ function initFilterListeners() {
 document.addEventListener('DOMContentLoaded', async () => {
   initSortHeaders();
   initFilterListeners();
+  await fetchLatestDDragonVersion();
   try {
     const index = await loadIndex();
     await loadAndRender(index.defaultPatch, index.defaultRank);
