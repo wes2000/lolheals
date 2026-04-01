@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoL Ally Healing Stats</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <h1 class="site-title">Ally Healing Stats</h1>
+      <p class="site-subtitle">Champion healing rankings across League of Legends</p>
+    </div>
+    <div class="filters">
+      <div class="filter-group">
+        <label for="patch-select">Patch</label>
+        <select id="patch-select"></select>
+      </div>
+      <div class="filter-group">
+        <label for="rank-select">Rank</label>
+        <select id="rank-select"></select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="chart-panel" aria-label="Top 20 champions by ally healing">
+      <h2 class="panel-title">Top 20 — Ally Healing Per Game</h2>
+      <div class="chart-container">
+        <div class="chart-skeleton" id="chart-skeleton"></div>
+        <canvas id="healing-chart" aria-label="Horizontal bar chart of champion ally healing"></canvas>
+      </div>
+    </section>
+
+    <section class="table-panel" aria-label="Full champion healing rankings">
+      <h2 class="panel-title">All Champions</h2>
+      <div class="table-container">
+        <div class="table-skeleton" id="table-skeleton"></div>
+        <table id="ranking-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th data-sort="name" class="sortable" tabindex="0" role="button">Champion</th>
+              <th data-sort="avgAllyHealing" class="sortable active desc" tabindex="0" role="button" aria-sort="descending">Avg Ally Healing</th>
+              <th data-sort="gamesAnalyzed" class="sortable" tabindex="0" role="button">Games Analyzed</th>
+              <th data-sort="source" class="sortable" tabindex="0" role="button">Source</th>
+            </tr>
+          </thead>
+          <tbody id="ranking-body"></tbody>
+        </table>
+      </div>
+      <div id="error-message" class="error-message" hidden></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Data last updated: <span id="last-updated">—</span></p>
+    <p>Ally healing = <code>totalHealsOnTeammates</code> (excludes self-healing)</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
